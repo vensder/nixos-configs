@@ -29,7 +29,7 @@ shellingham==1.5.4
 typer==0.20.0
 typing_extensions==4.15.0
 ujson==5.11.0
-virtualenv==20.33.1
+virtualenv==20.36.1
 yamkix==0.13.0
 yaml-lsp==0.2.1
 zipp==3.23.0
