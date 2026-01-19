@@ -3,7 +3,7 @@ black==25.9.0
 click==8.3.0
 distlib==0.4.0
 docstring-to-markdown==0.17
-filelock==3.18.0
+filelock==3.20.3
 flake8==7.3.0
 importlib_metadata==8.7.0
 jedi==0.19.2
